@@ -2,7 +2,7 @@
   "twitchFollowers": "389",
   "xFollowers": "639",
   "youtubeSubscribers": "58",
-  "youtubeTotalViews": "472,683",
+  "youtubeTotalViews": "472,697",
   "avgViewers": "4",
   "maxViewers": "170",
   "twitchUniqueAvg": "265",
@@ -33,7 +33,7 @@
       "views": "4,930"
     }
   ],
-  "lastUpdated": "2026-12-30 06:41",
+  "lastUpdated": "2026-12-30 13:41",
   "history": [
     {
       "time": "10-20",
@@ -106,6 +106,10 @@
     {
       "time": "12-29",
       "viewers": 2
+    },
+    {
+      "time": "12-30",
+      "viewers": 5
     }
   ]
 }
